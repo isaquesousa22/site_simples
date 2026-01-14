@@ -1,0 +1,59 @@
+:root{
+    --black: #121212;
+    --white: #FFFFFF;
+    --purple: #800080;
+}
+
+.light-theme{
+    --bg: var(--white); 
+    --fontColor: var(--black);
+    --btnBg: var(--black);
+    --btnFontColor: var(--white);
+}
+
+.dark-theme{
+    --bg: var(--black);
+    --fontColor: var(--purple);
+    --btnBg: var(--white);
+    --btnFontColor: var(--purple);
+}
+
+body{
+    background-color: var(--bg);
+    color: var(--fontColor);
+    font-family: 'Poppins', sans-serif;
+    transition: 0.3s;
+}
+
+li{
+    list-style-type: circle;
+}
+
+.list{
+    list-style: square;
+    font-weight: bold;
+}   
+
+#msg{
+    font-family: monospace;
+    font-size: large;
+    color: purple;
+}
+
+h1{
+    color: teal;
+}
+
+.btn{
+    background-color: var(--btnBg);
+    color: var(--btnFontColor);
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+.btn:focus{
+    outline: none;
+}
